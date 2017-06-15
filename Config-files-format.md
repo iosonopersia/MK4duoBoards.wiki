@@ -43,7 +43,7 @@ Additionally, if you write something like this...
 SERVO@_PIN
 ```
 
-...the program will replace the @'s with numbers from 0 to 3 (or whatever you will write). This way, it will be just like you wrote this:
+...the program will replace the @'s with numbers from 0 to 3 (or whatever you will write) ONLY FOR THAT SECTION. This way, it will be just like you wrote this:
 ```
 ###SERVO_0 [digital]
 SERVO0_PIN
