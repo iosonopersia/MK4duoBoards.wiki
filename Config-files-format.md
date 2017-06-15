@@ -57,17 +57,3 @@ SERVO2_PIN
 ###SERVO_3 [digital]
 SERVO3_PIN
 ```
-
-## microcontrollers.txt
-Here you can define every combination of Arduino IDE supported microcontrollers, with the respective code to reveal an error in case the user didn't select the right board from the Arduino IDE menu.
-
-### Microcontroller
-A microcontroller is defined by its name and its error checking code. Doing this makes the program also capable of recognise that microcontroller while importing **boards/ files**.
-
-Example:
-```
-###ATMega2560
-#if !defined(__AVR_ATmega2560__)
-    #error Oops!  Make sure you have 'Arduino Mega 2560' selected from the 'Tools -> Boards' menu.
-#endif
-```
