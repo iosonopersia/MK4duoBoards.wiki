@@ -39,7 +39,7 @@ PIN_NAME
 ```
 Additionally, if you write something like this...
 ```
-###SERVO_@ [digital] @ 0 3
+###SERVO_@ [digital] @@@ 0 3
 SERVO@_PIN
 ```
 
