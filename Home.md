@@ -1,4 +1,4 @@
-Welcome to the MK4DuoBoards wiki!
+Welcome to the MK4duoBoards wiki!
 
 If you find that some information is missing, please tell me and I'll try to add it here.
 
