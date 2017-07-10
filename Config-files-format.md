@@ -16,13 +16,13 @@ Example:
 ```
 
 ## knownPins.txt
-Here you can define what pins every MK4duo board has, in other words what pins does the MK4duo firmware support and recognise.
+Here you can define what pins every MK4duo board has, in other words what pins does the MK4duo firmware support and recognize.
 
 ### Pin
-A pin is identified by its MK4duo name. To add a pin you only have to add a line with its MK4Duo name. Doing this makes the program also capable of recognise that pin while importing **boards/ files**. The order you give to the pin names is reflected both in the order in which they are shown inside the tables of the program and in the order in which they will be exported.
+A pin is identified by its MK4duo name. To add a pin you only have to add a line with its MK4duo name. Doing this makes the program also capable of recognize that pin while importing **boards/ files**. The order you give to the pin names is reflected both in the order in which they are shown inside the tables of the program and in the order in which they will be exported.
 
 ### Section
-A section contains pins which have a similar role in the MK4Duo firmware. It's used to better organise pins. 
+A section contains pins which have a similar role in the MK4duo firmware. It's used to better organize pins. 
 You must specify also if the pins contained in that section are seen by the MK4duo firmware as digital or analog pins (generally only TEMPERATURE pins are considered analog).
 **Remember: SECTION_NAME should NEVER contains spaces!!!**
 
